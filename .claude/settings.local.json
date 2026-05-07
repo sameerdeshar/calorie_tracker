@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter create *)",
+      "Bash(flutter pub *)",
+      "Bash(flutter analyze *)",
+      "Read(//c/Users/DELL/.claude/projects/c--Users-DELL-Downloads-health-app/**)",
+      "Bash(powershell -Command \"\\(Get-Content lib/screens/log_food_screen.dart\\) -replace 'AppColors\\\\.textSecondary', 'AppColors.textMed' -replace 'AppColors\\\\.textPrimary', 'AppColors.textDark' -replace 'AppColors\\\\.calorie\\\\b', 'AppColors.calorieText' -replace 'AppColors\\\\.protein\\\\b', 'AppColors.proteinColor' -replace 'AppColors\\\\.carbs\\\\b', 'AppColors.carbsColor' -replace 'AppColors\\\\.fat\\\\b', 'AppColors.fatColor' -replace 'AppColors\\\\.fiber\\\\b', 'AppColors.fiberColor' | Set-Content lib/screens/log_food_screen.dart -Encoding utf8\")",
+      "Bash(powershell -Command \"\\(Get-Content lib/screens/log_food_screen.dart\\) -replace 'AppColors\\\\.textSecondary', 'AppColors.textMed' -replace 'AppColors\\\\.textPrimary', 'AppColors.textDark' -replace 'AppColors\\\\.calorie\\\\b', 'AppColors.calorieText' -replace 'AppColors\\\\.protein\\\\b', 'AppColors.proteinColor' -replace 'AppColors\\\\.carbs\\\\b', 'AppColors.carbsColor' -replace 'AppColors\\\\.fat\\\\b', 'AppColors.fatColor' -replace 'AppColors\\\\.fiber\\\\b', 'AppColors.fiberColor' | Set-Content lib/screens/log_food_screen.dart -Encoding utf8; \\(Get-Content lib/screens/history_screen.dart\\) -replace 'AppColors\\\\.textSecondary', 'AppColors.textMed' -replace 'AppColors\\\\.textPrimary', 'AppColors.textDark' -replace 'AppColors\\\\.calorie\\\\b', 'AppColors.calorieText' -replace 'AppColors\\\\.protein\\\\b', 'AppColors.proteinColor' -replace 'AppColors\\\\.carbs\\\\b', 'AppColors.carbsColor' | Set-Content lib/screens/history_screen.dart -Encoding utf8\")",
+      "Bash(powershell -Command ' *)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\DELL\\.claude\\projects\\c--Users-DELL-Downloads-health-app"
+    ]
+  }
+}

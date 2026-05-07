@@ -1,0 +1,53 @@
+name: health_app
+description: "A comprehensive health tracking app with AI-powered food analysis"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # State management
+  provider: ^6.1.2
+
+  # HTTP & API
+  http: ^1.2.1
+
+  # Local storage
+  shared_preferences: ^2.2.3
+  sqflite: ^2.3.3+1
+  path: ^1.9.0
+
+  # Image picker
+  image_picker: ^1.1.2
+
+  # Charts
+  fl_chart: ^0.69.0
+
+  # UI helpers
+  google_fonts: ^6.2.1
+  percent_indicator: ^4.2.3
+
+  # Date formatting
+  intl: ^0.19.0
+
+  # UUID
+  uuid: ^4.4.0
+
+  # Environment variables
+  flutter_dotenv: ^5.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - .env
